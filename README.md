@@ -18,6 +18,7 @@
 | [📊 Excel.md](Excel.md) | 📊 Microsoft Excel 365 | 🧭 Navigation · 🔢 Formulas · 🎨 Formatting |
 | [✍️ Markdown.md](Markdown.md) | ✍️ Markdown Syntax | 🔤 Headings · 📊 Tables · 💻 Code · 🔗 Links |
 | [🟡 GoogleColab.md](GoogleColab.md) | 🟡 Google Colab Notebooks | 📓 Cells · ☁️ Drive · ⚡ Runtime · 🔧 Magic Cmds |
+| [🦄 Django.md](Django.md) | 🦄 Django Web Framework | 🏗️ Setup · 🗄️ ORM · 🌐 Views · 🛡️ Admin · 🧪 Tests |
 
 ---
 
@@ -65,7 +66,8 @@ D:\shortcutkey\
 ├── 🔀 Git.md             🔀 Git version control
 ├── 📊 Excel.md           📊 Microsoft Excel
 ├── ✍️ Markdown.md        ✍️ Markdown syntax
-└── 🟡 GoogleColab.md     🟡 Google Colab notebooks
+├── 🟡 GoogleColab.md     🟡 Google Colab notebooks
+└── 🦄 Django.md          🦄 Django web framework
 ```
 
 ---
