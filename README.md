@@ -19,6 +19,7 @@
 | [✍️ Markdown.md](Markdown.md) | ✍️ Markdown Syntax | 🔤 Headings · 📊 Tables · 💻 Code · 🔗 Links |
 | [🟡 GoogleColab.md](GoogleColab.md) | 🟡 Google Colab Notebooks | 📓 Cells · ☁️ Drive · ⚡ Runtime · 🔧 Magic Cmds |
 | [🦄 Django.md](Django.md) | 🦄 Django Web Framework | 🏗️ Setup · 🗄️ ORM · 🌐 Views · 🛡️ Admin · 🧪 Tests |
+| [⚛️ React.md](React.md) | ⚛️ React Framework | 🧩 Components · 🪝 Hooks · 🔀 Router · 📡 Fetching · 🎨 Styling |
 
 ---
 
@@ -68,6 +69,7 @@ D:\shortcutkey\
 ├── ✍️ Markdown.md        ✍️ Markdown syntax
 ├── 🟡 GoogleColab.md     🟡 Google Colab notebooks
 └── 🦄 Django.md          🦄 Django web framework
+└── ⚛️ React.md           ⚛️ React framework
 ```
 
 ---
